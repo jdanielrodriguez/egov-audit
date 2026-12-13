@@ -400,11 +400,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T10:36:26-06:00",
         "url": "https://munimazate.gob.gt"
+      },
+      {
+        "detalle": "muerta 34x (incl. navegador), sin reemplazo; se mantiene",
+        "evento": "caida",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T17:42:10-06:00",
+        "url": "https://munimazate.gob.gt"
       }
     ],
-    "fallos_consecutivos": 33,
+    "fallos_consecutivos": 34,
     "municipio": "Mazatenango",
-    "ultima_verificacion": "2026-12-12T10:36:26-06:00",
+    "ultima_verificacion": "2026-12-12T17:42:10-06:00",
     "url_vigente": "https://munimazate.gob.gt"
   },
   "1008": {
@@ -808,11 +815,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T10:51:07-06:00",
         "url": "https://www.munisamayac.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T17:59:48-06:00",
+        "url": "https://www.munisamayac.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Samayac",
-    "ultima_verificacion": "2026-12-12T10:51:07-06:00",
+    "ultima_verificacion": "2026-12-12T17:59:48-06:00",
     "url_vigente": "https://www.munisamayac.gob.gt"
   },
   "1014": {
@@ -1216,11 +1230,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T11:03:06-06:00",
         "url": "https://www.munipatulul.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T18:14:16-06:00",
+        "url": "https://www.munipatulul.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Patulul",
-    "ultima_verificacion": "2026-12-12T11:03:06-06:00",
+    "ultima_verificacion": "2026-12-12T18:14:16-06:00",
     "url_vigente": "https://www.munipatulul.gob.gt"
   },
   "1020": {
@@ -1624,11 +1645,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T11:15:31-06:00",
         "url": "https://www.muniriobravo.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T18:29:09-06:00",
+        "url": "https://www.muniriobravo.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Río Bravo",
-    "ultima_verificacion": "2026-12-12T11:15:31-06:00",
+    "ultima_verificacion": "2026-12-12T18:29:09-06:00",
     "url_vigente": "https://www.muniriobravo.gob.gt"
   },
   "1101": {
@@ -2032,11 +2060,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:32:25-06:00",
         "url": "https://www.munireu.gob.gt/"
+      },
+      {
+        "detalle": "",
+        "evento": "reactivada",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:31:16-06:00",
+        "url": "https://www.munireu.gob.gt/"
       }
     ],
-    "fallos_consecutivos": 1,
+    "fallos_consecutivos": 0,
     "municipio": "Retalhuleu",
-    "ultima_verificacion": "2026-12-12T09:32:25-06:00",
+    "ultima_verificacion": "2026-12-12T16:31:16-06:00",
     "url_vigente": "https://www.munireu.gob.gt/"
   },
   "1105": {
@@ -2440,11 +2475,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:40:27-06:00",
         "url": "https://munisanfelipe.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:40:55-06:00",
+        "url": "https://munisanfelipe.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "San Felipe",
-    "ultima_verificacion": "2026-12-12T09:40:27-06:00",
+    "ultima_verificacion": "2026-12-12T16:40:55-06:00",
     "url_vigente": "https://munisanfelipe.gob.gt"
   },
   "1108": {
@@ -2848,11 +2890,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:44:29-06:00",
         "url": "https://www.municipalidaddenuevosancarlos.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:45:48-06:00",
+        "url": "https://www.municipalidaddenuevosancarlos.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Nuevo San Carlos",
-    "ultima_verificacion": "2026-12-12T09:44:29-06:00",
+    "ultima_verificacion": "2026-12-12T16:45:48-06:00",
     "url_vigente": "https://www.municipalidaddenuevosancarlos.gob.gt"
   },
   "1109": {
@@ -3256,11 +3305,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:47:14-06:00",
         "url": "https://munielasintal.gob.gt"
+      },
+      {
+        "detalle": "muerta 58x (incl. navegador), sin reemplazo; se mantiene",
+        "evento": "caida",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:49:06-06:00",
+        "url": "https://munielasintal.gob.gt"
       }
     ],
-    "fallos_consecutivos": 57,
+    "fallos_consecutivos": 58,
     "municipio": "El Asintal",
-    "ultima_verificacion": "2026-12-12T09:47:14-06:00",
+    "ultima_verificacion": "2026-12-12T16:49:06-06:00",
     "url_vigente": "https://munielasintal.gob.gt"
   },
   "1201": {
@@ -3664,11 +3720,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:47:14-06:00",
         "url": "https://municipalidaddesanmarcos.gob.gt"
+      },
+      {
+        "detalle": "acceso restringido (403/401/429); el sitio existe, se mantiene",
+        "evento": "restringido",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:49:06-06:00",
+        "url": "https://municipalidaddesanmarcos.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "San Marcos",
-    "ultima_verificacion": "2026-12-12T09:47:14-06:00",
+    "ultima_verificacion": "2026-12-12T16:49:06-06:00",
     "url_vigente": "https://municipalidaddesanmarcos.gob.gt"
   },
   "1204": {
@@ -4072,11 +4135,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:54:58-06:00",
         "url": "https://municomitancillo.com.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "reactivada",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:55:29-06:00",
+        "url": "https://municomitancillo.com.gt"
       }
     ],
-    "fallos_consecutivos": 1,
+    "fallos_consecutivos": 0,
     "municipio": "Comitancillo",
-    "ultima_verificacion": "2026-12-12T09:54:58-06:00",
+    "ultima_verificacion": "2026-12-12T16:55:29-06:00",
     "url_vigente": "https://municomitancillo.com.gt"
   },
   "1206": {
@@ -4480,11 +4550,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:57:41-06:00",
         "url": "https://municoncepciontutuapa.com"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:58:46-06:00",
+        "url": "https://municoncepciontutuapa.com"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Concepción Tutuapa",
-    "ultima_verificacion": "2026-12-12T09:57:41-06:00",
+    "ultima_verificacion": "2026-12-12T16:58:46-06:00",
     "url_vigente": "https://municoncepciontutuapa.com"
   },
   "1209": {
@@ -4888,11 +4965,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T10:00:21-06:00",
         "url": "https://www.munitajumulco.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T17:01:59-06:00",
+        "url": "https://www.munitajumulco.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Tajumulco",
-    "ultima_verificacion": "2026-12-12T10:00:21-06:00",
+    "ultima_verificacion": "2026-12-12T17:01:59-06:00",
     "url_vigente": "https://www.munitajumulco.gob.gt"
   },
   "1213": {
@@ -5296,11 +5380,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T10:09:27-06:00",
         "url": "https://munieltumbador.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "reactivada",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T17:10:01-06:00",
+        "url": "https://munieltumbador.gob.gt"
       }
     ],
-    "fallos_consecutivos": 1,
+    "fallos_consecutivos": 0,
     "municipio": "El Tumbador",
-    "ultima_verificacion": "2026-12-12T10:09:27-06:00",
+    "ultima_verificacion": "2026-12-12T17:10:01-06:00",
     "url_vigente": "https://munieltumbador.gob.gt"
   },
   "1216": {
@@ -5704,11 +5795,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T10:13:27-06:00",
         "url": "https://www.municatarina.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T17:14:50-06:00",
+        "url": "https://www.municatarina.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Catarina",
-    "ultima_verificacion": "2026-12-12T10:13:27-06:00",
+    "ultima_verificacion": "2026-12-12T17:14:50-06:00",
     "url_vigente": "https://www.municatarina.gob.gt"
   },
   "1219": {
@@ -6112,11 +6210,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T10:16:02-06:00",
         "url": "https://www.munisanpablo.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T17:18:00-06:00",
+        "url": "https://www.munisanpablo.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "San Pablo",
-    "ultima_verificacion": "2026-12-12T10:16:02-06:00",
+    "ultima_verificacion": "2026-12-12T17:18:00-06:00",
     "url_vigente": "https://www.munisanpablo.gob.gt"
   },
   "1222": {
@@ -6520,11 +6625,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T10:21:24-06:00",
         "url": "https://munipajapita.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T17:24:25-06:00",
+        "url": "https://munipajapita.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Pajapita",
-    "ultima_verificacion": "2026-12-12T10:21:24-06:00",
+    "ultima_verificacion": "2026-12-12T17:24:25-06:00",
     "url_vigente": "https://munipajapita.gob.gt"
   },
   "1224": {
@@ -6928,11 +7040,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T10:22:43-06:00",
         "url": "https://www.munisanjoseojetenam.gob.gt"
+      },
+      {
+        "detalle": "acceso restringido (403/401/429); el sitio existe, se mantiene",
+        "evento": "restringido",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T17:26:01-06:00",
+        "url": "https://www.munisanjoseojetenam.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "San José Ojetenam",
-    "ultima_verificacion": "2026-12-12T10:22:43-06:00",
+    "ultima_verificacion": "2026-12-12T17:26:01-06:00",
     "url_vigente": "https://www.munisanjoseojetenam.gob.gt"
   },
   "1228": {
@@ -7336,11 +7455,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T10:28:06-06:00",
         "url": "https://munirioblanco.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T17:32:26-06:00",
+        "url": "https://munirioblanco.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Río Blanco",
-    "ultima_verificacion": "2026-12-12T10:28:06-06:00",
+    "ultima_verificacion": "2026-12-12T17:32:26-06:00",
     "url_vigente": "https://munirioblanco.gob.gt"
   },
   "701": {
@@ -7744,11 +7870,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T11:35:17-06:00",
         "url": "https://municipalidaddesolola.gob.gt/"
+      },
+      {
+        "detalle": "",
+        "evento": "reactivada",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T18:49:58-06:00",
+        "url": "https://municipalidaddesolola.gob.gt/"
       }
     ],
-    "fallos_consecutivos": 1,
+    "fallos_consecutivos": 0,
     "municipio": "Sololá",
-    "ultima_verificacion": "2026-12-12T11:35:17-06:00",
+    "ultima_verificacion": "2026-12-12T18:49:58-06:00",
     "url_vigente": "https://municipalidaddesolola.gob.gt/"
   },
   "702": {
@@ -8152,11 +8285,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T11:35:18-06:00",
         "url": "https://sanjosechacaya.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T18:49:59-06:00",
+        "url": "https://sanjosechacaya.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "San José Chacayá",
-    "ultima_verificacion": "2026-12-12T11:35:18-06:00",
+    "ultima_verificacion": "2026-12-12T18:49:59-06:00",
     "url_vigente": "https://sanjosechacaya.gob.gt"
   },
   "704": {
@@ -8560,11 +8700,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T11:38:00-06:00",
         "url": "https://www.munisantaluciautatlan.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T18:53:11-06:00",
+        "url": "https://www.munisantaluciautatlan.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Santa Lucía Utatlán",
-    "ultima_verificacion": "2026-12-12T11:38:00-06:00",
+    "ultima_verificacion": "2026-12-12T18:53:11-06:00",
     "url_vigente": "https://www.munisantaluciautatlan.gob.gt"
   },
   "710": {
@@ -8968,11 +9115,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T11:48:44-06:00",
         "url": "https://municipalidaddepanajachel.gob.gt/"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T19:06:04-06:00",
+        "url": "https://municipalidaddepanajachel.gob.gt/"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Panajachel",
-    "ultima_verificacion": "2026-12-12T11:48:44-06:00",
+    "ultima_verificacion": "2026-12-12T19:06:04-06:00",
     "url_vigente": "https://municipalidaddepanajachel.gob.gt/"
   },
   "711": {
@@ -9376,11 +9530,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T11:48:45-06:00",
         "url": "https://www.munisantacatarinapalopo.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T19:06:04-06:00",
+        "url": "https://www.munisantacatarinapalopo.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Santa Catarina Palopó",
-    "ultima_verificacion": "2026-12-12T11:48:45-06:00",
+    "ultima_verificacion": "2026-12-12T19:06:04-06:00",
     "url_vigente": "https://www.munisantacatarinapalopo.gob.gt"
   },
   "713": {
@@ -9784,11 +9945,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T11:51:23-06:00",
         "url": "https://www.munisanlucas.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T19:09:13-06:00",
+        "url": "https://www.munisanlucas.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "San Lucas Tolimán",
-    "ultima_verificacion": "2026-12-12T11:51:23-06:00",
+    "ultima_verificacion": "2026-12-12T19:09:13-06:00",
     "url_vigente": "https://www.munisanlucas.gob.gt"
   },
   "719": {
@@ -10192,11 +10360,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T12:08:27-06:00",
         "url": "https://munisantiagoatitlan.gob.gt"
+      },
+      {
+        "detalle": "muerta 6x (incl. navegador), sin reemplazo; se mantiene",
+        "evento": "caida",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T19:29:18-06:00",
+        "url": "https://munisantiagoatitlan.gob.gt"
       }
     ],
-    "fallos_consecutivos": 5,
+    "fallos_consecutivos": 6,
     "municipio": "Santiago Atitlán",
-    "ultima_verificacion": "2026-12-12T12:08:27-06:00",
+    "ultima_verificacion": "2026-12-12T19:29:18-06:00",
     "url_vigente": "https://munisantiagoatitlan.gob.gt"
   },
   "801": {
@@ -10600,11 +10775,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T11:18:11-06:00",
         "url": "https://munitotonicapan.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T18:32:22-06:00",
+        "url": "https://munitotonicapan.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Totonicapán",
-    "ultima_verificacion": "2026-12-12T11:18:11-06:00",
+    "ultima_verificacion": "2026-12-12T18:32:22-06:00",
     "url_vigente": "https://munitotonicapan.gob.gt"
   },
   "803": {
@@ -11008,11 +11190,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T11:20:55-06:00",
         "url": "https://sitio.munisanfranciscoelalto.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T18:35:36-06:00",
+        "url": "https://sitio.munisanfranciscoelalto.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "San Francisco El Alto",
-    "ultima_verificacion": "2026-12-12T11:20:55-06:00",
+    "ultima_verificacion": "2026-12-12T18:35:36-06:00",
     "url_vigente": "https://sitio.munisanfranciscoelalto.gob.gt"
   },
   "901": {
@@ -11402,11 +11591,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:01:24-06:00",
         "url": "https://munixela.gob.gt"
+      },
+      {
+        "detalle": "acceso restringido (403/401/429); el sitio existe, se mantiene",
+        "evento": "restringido",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:01:25-06:00",
+        "url": "https://munixela.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Quetzaltenango",
-    "ultima_verificacion": "2026-12-12T09:01:24-06:00",
+    "ultima_verificacion": "2026-12-12T16:01:25-06:00",
     "url_vigente": "https://munixela.gob.gt"
   },
   "902": {
@@ -11810,11 +12006,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:01:25-06:00",
         "url": "https://www.salcaja.gob.gt/"
+      },
+      {
+        "detalle": "acceso restringido (403/401/429); el sitio existe, se mantiene",
+        "evento": "restringido",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:01:26-06:00",
+        "url": "https://www.salcaja.gob.gt/"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Salcajá",
-    "ultima_verificacion": "2026-12-12T09:01:25-06:00",
+    "ultima_verificacion": "2026-12-12T16:01:26-06:00",
     "url_vigente": "https://www.salcaja.gob.gt/"
   },
   "907": {
@@ -12218,11 +12421,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:09:25-06:00",
         "url": "https://www.municajola.com"
+      },
+      {
+        "detalle": "muerta 58x (incl. navegador), sin reemplazo; se mantiene",
+        "evento": "caida",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:11:01-06:00",
+        "url": "https://www.municajola.com"
       }
     ],
-    "fallos_consecutivos": 57,
+    "fallos_consecutivos": 58,
     "municipio": "Cajolá",
-    "ultima_verificacion": "2026-12-12T09:09:25-06:00",
+    "ultima_verificacion": "2026-12-12T16:11:01-06:00",
     "url_vigente": "https://www.municajola.com"
   },
   "909": {
@@ -12626,11 +12836,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:15:20-06:00",
         "url": "https://www.munisanjuanostuncalco.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "reactivada",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:14:26-06:00",
+        "url": "https://www.munisanjuanostuncalco.gob.gt"
       }
     ],
-    "fallos_consecutivos": 1,
+    "fallos_consecutivos": 0,
     "municipio": "San Juan Ostuncalco",
-    "ultima_verificacion": "2026-12-12T09:15:20-06:00",
+    "ultima_verificacion": "2026-12-12T16:14:26-06:00",
     "url_vigente": "https://www.munisanjuanostuncalco.gob.gt"
   },
   "910": {
@@ -13034,11 +13251,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:15:21-06:00",
         "url": "https://munisanmateo.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:14:27-06:00",
+        "url": "https://munisanmateo.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "San Mateo",
-    "ultima_verificacion": "2026-12-12T09:15:21-06:00",
+    "ultima_verificacion": "2026-12-12T16:14:27-06:00",
     "url_vigente": "https://munisanmateo.gob.gt"
   },
   "915": {
@@ -13442,11 +13666,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:23:14-06:00",
         "url": "https://www.munihuitan.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:23:05-06:00",
+        "url": "https://www.munihuitan.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Huitán",
-    "ultima_verificacion": "2026-12-12T09:23:14-06:00",
+    "ultima_verificacion": "2026-12-12T16:23:05-06:00",
     "url_vigente": "https://www.munihuitan.gob.gt"
   },
   "918": {
@@ -13850,11 +14081,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:25:57-06:00",
         "url": "https://municipalidadsanfranciscolaunion.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:26:19-06:00",
+        "url": "https://municipalidadsanfranciscolaunion.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "San Francisco La Unión",
-    "ultima_verificacion": "2026-12-12T09:25:57-06:00",
+    "ultima_verificacion": "2026-12-12T16:26:19-06:00",
     "url_vigente": "https://municipalidadsanfranciscolaunion.gob.gt"
   },
   "920": {
@@ -14258,11 +14496,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:28:37-06:00",
         "url": "https://municoatepeque.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:29:32-06:00",
+        "url": "https://municoatepeque.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Coatepeque",
-    "ultima_verificacion": "2026-12-12T09:28:37-06:00",
+    "ultima_verificacion": "2026-12-12T16:29:32-06:00",
     "url_vigente": "https://municoatepeque.gob.gt"
   },
   "921": {
@@ -14666,11 +14911,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:28:41-06:00",
         "url": "https://munigenova.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:29:36-06:00",
+        "url": "https://munigenova.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Génova",
-    "ultima_verificacion": "2026-12-12T09:28:41-06:00",
+    "ultima_verificacion": "2026-12-12T16:29:36-06:00",
     "url_vigente": "https://munigenova.gob.gt"
   },
   "923": {
@@ -15074,11 +15326,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:30:01-06:00",
         "url": "https://www.munilaesperanza.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:31:13-06:00",
+        "url": "https://www.munilaesperanza.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "La Esperanza",
-    "ultima_verificacion": "2026-12-12T09:30:01-06:00",
+    "ultima_verificacion": "2026-12-12T16:31:13-06:00",
     "url_vigente": "https://www.munilaesperanza.gob.gt"
   },
   "924": {
@@ -15482,11 +15741,18 @@
         "fecha": "2026-12-12",
         "ts": "2026-12-12T09:30:01-06:00",
         "url": "https://www.munipalestinadelosaltos.gob.gt"
+      },
+      {
+        "detalle": "",
+        "evento": "verificada_ok",
+        "fecha": "2026-12-12",
+        "ts": "2026-12-12T16:31:16-06:00",
+        "url": "https://www.munipalestinadelosaltos.gob.gt"
       }
     ],
     "fallos_consecutivos": 0,
     "municipio": "Palestina de Los Altos",
-    "ultima_verificacion": "2026-12-12T09:30:01-06:00",
+    "ultima_verificacion": "2026-12-12T16:31:16-06:00",
     "url_vigente": "https://www.munipalestinadelosaltos.gob.gt"
   }
 }
